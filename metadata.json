@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Chat",
+  "description": "Real-time public chat client with Google Gemini 3.5 Flash AI, HD voice & video calls, chat screenshot capture, stories & status updates, custom theme wallpapers, friend discovery & group channels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
